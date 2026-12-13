@@ -1,0 +1,71 @@
+{
+  "stats": {
+    "lines": 154,
+    "failed": 93,
+    "accepted": 61
+  },
+  "findings": [
+    {
+      "type": "Possible account compromise",
+      "severity": "CRITICAL",
+      "mitre": "T1078",
+      "ip": "192.0.2.45",
+      "user": "deploy",
+      "time": "2026-01-15T12:01:00",
+      "prior_failures": 18
+    },
+    {
+      "type": "Brute force",
+      "severity": "HIGH",
+      "mitre": "T1110.001",
+      "ip": "198.51.100.23",
+      "failures": 45,
+      "users_targeted": [
+        "root"
+      ],
+      "first_seen": "2026-01-15T10:00:00",
+      "last_seen": "2026-01-15T10:01:28"
+    },
+    {
+      "type": "Brute force",
+      "severity": "HIGH",
+      "mitre": "T1110.001",
+      "ip": "192.0.2.45",
+      "failures": 18,
+      "users_targeted": [
+        "deploy"
+      ],
+      "first_seen": "2026-01-15T12:00:00",
+      "last_seen": "2026-01-15T12:00:51"
+    },
+    {
+      "type": "Password spraying",
+      "severity": "HIGH",
+      "mitre": "T1110.003",
+      "ip": "203.0.113.77",
+      "failures": 20,
+      "distinct_users": 10,
+      "users_targeted": [
+        "admin",
+        "ftp",
+        "git",
+        "guest",
+        "oracle",
+        "postgres",
+        "root",
+        "test",
+        "ubuntu",
+        "user"
+      ],
+      "first_seen": "2026-01-15T11:10:00",
+      "last_seen": "2026-01-15T11:14:45"
+    },
+    {
+      "type": "User enumeration",
+      "severity": "MEDIUM",
+      "mitre": "T1087",
+      "ip": "203.0.113.77",
+      "invalid_users": 10
+    }
+  ]
+}
